@@ -1,0 +1,47 @@
+{
+  "name": "token-launchpad",
+  "version": "1.0.0",
+  "description": "A platform for creating and launching ERC-20 tokens without coding knowledge",
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "compile": "hardhat compile",
+    "test": "hardhat test",
+    "deploy": "hardhat run scripts/deploy.js --network localhost",
+    "node": "hardhat node"
+  },
+  "dependencies": {
+    "@hookform/resolvers": "^3.3.2",
+    "@rainbow-me/rainbowkit": "^1.2.0",
+    "autoprefixer": "^10.4.16",
+    "clsx": "^2.0.0",
+    "ethers": "^6.8.0",
+    "framer-motion": "^10.16.4",
+    "lucide-react": "^0.292.0",
+    "next": "^14.0.0",
+    "postcss": "^8.4.31",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0",
+    "react-hook-form": "^7.47.0",
+    "recharts": "^2.8.0",
+    "tailwind-merge": "^2.0.0",
+    "tailwindcss": "^3.3.0",
+    "viem": "^1.19.0",
+    "wagmi": "^1.4.0",
+    "zod": "^3.22.4"
+  },
+  "devDependencies": {
+    "@nomicfoundation/hardhat-toolbox": "^4.0.0",
+    "@openzeppelin/contracts": "^5.0.0",
+    "@types/node": "^20.8.0",
+    "@types/react": "^18.2.0",
+    "@types/react-dom": "^18.2.0",
+    "eslint": "^8.51.0",
+    "eslint-config-next": "^14.0.0",
+    "hardhat": "^2.17.0",
+    "pino-pretty": "^10.3.1",
+    "typescript": "^5.2.0"
+  }
+}
